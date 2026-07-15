@@ -1,0 +1,17 @@
+[project]
+name = "windowsautosetup"
+version = "0.1.0"
+description = "this is for auto-installing apps on ur new Windows ig (read README.md for more)"
+authors = [
+    {name = "Silletr",email = "silletrMain@gmail.com"}
+]
+license = {text = "MIT"}
+requires-python = ">=3.12"
+dependencies = [
+    "loguru (>=0.7.3,<0.8.0)"
+]
+package_mode = true
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
