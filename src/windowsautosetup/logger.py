@@ -2,15 +2,16 @@ from loguru import logger
 
 
 def setup_logger(filename: str = "app.log"):
-    LOG_FORMAT: str = (
-        "<green>{time:YYYY-MM-DD HH:MM{</green> | "
-        "<level>{level: <8}>/ | "
-        "<cyan>{name}</cyan>:<cyan>functions</cyan>:<cyan>{line}</cyan> | "
-        "<level>{message}</level>"
+
+    LOG_FORMAT: str = (     
+        "<green>{time:YYYY-MM-DD HH:mm:ss}</green> | "     
+        "<level>{level: <8}</level> | "     
+        "<cyan>{name}</cyan>:<cyan>{function}</cyan>:<cyan>{line}</cyan> | "     
+        "<level>{message}</level>" 
     )
-    log = logger.add(
+
+    log: int = logger.add(
         sink=filename,
-        compression="zip",
         level="INFO",
         format=LOG_FORMAT,
         encoding="UTF-8",
