@@ -5,6 +5,7 @@ import re
 
 # File to install: Seelen.UI_VERSION_x64_setup.exe
 logger_setup = setup_logger("logs/seelen_ui_installer.log")
+
 username: str = "eythaann"
 filename: str = "Seelen.UI_*_x64_setup.exe"
 url: str = "https://github.com/eythaann/Seelen-UI/releases/latest/"
@@ -15,8 +16,7 @@ def get_latest_seelen_setup_url() -> str | None:
     """Returns direct download URL for x64 setup.exe from latest release"""
 
     api_url = "https://api.github.com/repos/eythaann/Seelen-UI/releases/latest"
-
-    # Not sensitive to URL, because Github saves 'em all, including old repo names, even if it's gonna be:
+    # api_url = not sensitive to URL, because Github saves all aliases, including old repo names, even if it's gonna be:
     # github.com/Seelen-UI/Seelen-UI
 
     try:
@@ -35,8 +35,6 @@ def get_latest_seelen_setup_url() -> str | None:
     except requests.RequestException as e:
         log(f"Failed to fetch latest release: {e}", "error")
         return None
-
-
 #  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 
