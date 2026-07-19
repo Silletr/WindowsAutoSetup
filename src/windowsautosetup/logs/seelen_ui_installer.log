@@ -1,5 +1,55 @@
-2026-07-16 19:15:43 | INFO     | logger:log:23 | Downloading: https://github.com/eythaann/Seelen-UI/releases/download/v2.7.4/Seelen.UI_2.7.4_x64-setup.exe
-2026-07-16 19:16:46 | INFO     | logger:log:23 | Downloading: https://github.com/eythaann/Seelen-UI/releases/download/v2.7.4/Seelen.UI_2.7.4_x64-setup.exe
-2026-07-16 19:17:00 | INFO     | logger:log:23 | ✅ Downloaded to: C:\Downloads\Seelen-UI_by_Windows-Auto-Update
-2026-07-16 19:19:03 | INFO     | logger:log:23 | Downloading: https://github.com/eythaann/Seelen-UI/releases/download/v2.7.4/Seelen.UI_2.7.4_x64-setup.exe
-2026-07-16 19:19:15 | INFO     | logger:log:23 | ✅ Downloaded to: C:\Downloads\Seelen-UI_by_Windows-Auto-Update.exe
+2026-07-19 14:56:49 | 
+INFO     | 
+logger:log:39 | 
+Downloading: https://github.com/eythaann/Seelen-UI/releases/download/v2.7.4/Seelen.UI_2.7.4_x64-setup.exe
+
+2026-07-19 14:57:14 | 
+INFO     | 
+logger:log:39 | 
+✅ Downloaded to: C:\Users\Silletr\AutoWindowsSetup\Seelen.UI_latest_x64_setup.exe
+
+2026-07-19 14:57:14 | 
+INFO     | 
+logger:log:39 | 
+✅ Backed up file: C:\Program Files\Seelen\Seelen UI\seelen-ui.exe to C:\Users\Silletr\AutoWindowsSetup\Backup\Seelen UI\seelen-ui.exe
+
+2026-07-19 14:57:14 | 
+INFO     | 
+logger:log:39 | 
+✅ Backed up file: C:\Program Files\Seelen\Seelen UI\SHA256SUMS to C:\Users\Silletr\AutoWindowsSetup\Backup\Seelen UI\SHA256SUMS
+
+2026-07-19 14:57:14 | 
+INFO     | 
+logger:log:39 | 
+✅ Backed up file: C:\Program Files\Seelen\Seelen UI\SHA256SUMS.sig to C:\Users\Silletr\AutoWindowsSetup\Backup\Seelen UI\SHA256SUMS.sig
+
+2026-07-19 14:57:14 | 
+INFO     | 
+logger:log:39 | 
+✅ Backed up file: C:\Program Files\Seelen\Seelen UI\slu-service.exe to C:\Users\Silletr\AutoWindowsSetup\Backup\Seelen UI\slu-service.exe
+
+2026-07-19 14:57:14 | 
+INFO     | 
+logger:log:39 | 
+✅ Backed up file: C:\Program Files\Seelen\Seelen UI\slu.exe to C:\Users\Silletr\AutoWindowsSetup\Backup\Seelen UI\slu.exe
+
+2026-07-19 14:57:14 | 
+INFO     | 
+logger:log:39 | 
+✅ Backed up file: C:\Program Files\Seelen\Seelen UI\sluhk.dll to C:\Users\Silletr\AutoWindowsSetup\Backup\Seelen UI\sluhk.dll
+
+2026-07-19 14:57:15 | 
+INFO     | 
+logger:log:39 | 
+✅ Backed up directory: C:\Program Files\Seelen\Seelen UI\static to C:\Users\Silletr\AutoWindowsSetup\Backup\Seelen UI\static
+
+2026-07-19 14:57:15 | 
+INFO     | 
+logger:log:39 | 
+✅ Backed up file: C:\Program Files\Seelen\Seelen UI\uninstall.exe to C:\Users\Silletr\AutoWindowsSetup\Backup\Seelen UI\uninstall.exe
+
+2026-07-19 14:57:15 | 
+INFO     | 
+logger:log:39 | 
+✅ Backed up Seelen UI files to: C:\Users\Silletr\AutoWindowsSetup\Backup\Seelen UI
+
